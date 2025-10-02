@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover Our Story - The Place Restaurant"
+    />
+    <title>The Place | Our Story</title>
+
+  
+    <link rel="stylesheet" href="styles/main.css"/>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">The Place</div>
+      <nav>
+        <ul>
+          <li><a href="#">Welcome</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Reservations</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="our-story">
+      <div class="story-text">
+        <h2>Discover</h2>
+        <h1>Our Story</h1>
+        <img class="star" src="assets/Star.png" alt="star icon" />
+        <p>This is a my web page modeled after the assignment in class.</p>
+        <a href="#">About Us</a>
+      </div>
+
+      <figure>
+        <img src="assets/our-story.jpg" alt="Restaurant interior" />
+      </figure>
+    </section>
+  </body>
+</html>
